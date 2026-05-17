@@ -1,0 +1,8 @@
+[package]
+name = "hellomynewworld"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+equationsolver = {path = "crate_deps/equationsolver"}
+inquire = {path = "crate_deps/3rdparty/inquire/inquire", features = ["console"]}

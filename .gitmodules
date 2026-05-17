@@ -1,0 +1,3 @@
+[submodule "crate_deps/3rdparty/inquire"]
+	path = crate_deps/3rdparty/inquire
+	url = https://github.com/mikaelmello/inquire
